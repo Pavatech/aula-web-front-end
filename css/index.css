@@ -1,0 +1,22 @@
+h1{ 
+
+    background-color: #f0f0f0;
+}
+
+@media (min-width: 1000px){
+ 
+    H1{
+        
+        background-color: red;
+    }
+
+    DIV{
+        backgroud-color: #f0f0f0;
+        display: flex;
+        a {
+            align-items: right;
+            padding: 10px;
+            background-color: #f0f0f0;
+        }
+    }
+}
